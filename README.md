@@ -27,7 +27,7 @@ Interactive Power BI dashboard built to analyze restaurant data, customer rating
 - Built an interactive Azure Map with drill-down functionality and rich tooltips to explore restaurant distribution across continents, countries, and cities.
 - Interactive slicers and cross-filtering make it easy to compare restaurant performance across different geographical levels.
 - Designed a mobile layout, ensuring the dashboard remains accessible and user-friendly across both desktop and mobile devices.
-
+  
 ## Skills
 - Data Cleaning
 - Data Modeling
@@ -37,7 +37,7 @@ Interactive Power BI dashboard built to analyze restaurant data, customer rating
 - Data Visualization
 
 ## Dashboard Preview
-<a href= " https://app.powerbi.com/groups/me/reports/d66f03cc-4ce6-45a0-8376-4d88cce479be/a24407e1a16cbc81d114?ctid=c794a269-2e9b-4777-ad46-2d19d81196d6&experience=power-bi&bookmarkGuid=8bd0a72a-9b8b-48a5-aaa5-b325ff7fbb47" > Live dashboard </a>
+<a href= "https://app.powerbi.com/groups/me/reports/d66f03cc-4ce6-45a0-8376-4d88cce479be/a24407e1a16cbc81d114?ctid=c794a269-2e9b-4777-ad46-2d19d81196d6&experience=power-bi&bookmarkGuid=8bd0a72a-9b8b-48a5-aaa5-b325ff7fbb47" > Live dashboard </a>
 
 ## Dashboard
 <img width="1291" height="676" alt="image" src="https://github.com/user-attachments/assets/e38e79ee-a03e-46ee-a978-798b051cf741" />
